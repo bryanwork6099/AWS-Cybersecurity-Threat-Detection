@@ -1,0 +1,31 @@
+{
+    "CapturedAtUtc":  "2026-12-02T07:19:02.7581084Z",
+    "Region":  "ap-southeast-1",
+    "Pipeline":  {
+                     "KinesisStream":  "cicids2017-threat-stream",
+                     "KinesisStatus":  "ACTIVE",
+                     "LambdaFunction":  "cicids2017-threat-inference",
+                     "LambdaState":  "Active",
+                     "LambdaPackageType":  "Image",
+                     "LambdaMemoryMB":  1024,
+                     "EventSourceMappingState":  "Enabled",
+                     "LastProcessingResult":  "OK"
+                 },
+    "Persistence":  {
+                        "DynamoDBTable":  "cicids2017-threat-detections",
+                        "TableStatus":  "ACTIVE",
+                        "BillingMode":  "PAY_PER_REQUEST",
+                        "TTLAttribute":  "expires_at",
+                        "TTLStatus":  "ENABLED",
+                        "DetectionCount":  1441,
+                        "ScannedCount":  1441
+                    },
+    "RuntimeValidation":  {
+                              "ReplayRecordsSubmitted":  10000,
+                              "EarlierTestRecords":  5,
+                              "TotalRecordsReceived":  10005,
+                              "TotalRecordsProcessed":  10005,
+                              "SuspiciousDetections":  1441,
+                              "ProcessingFailures":  0
+                          }
+}

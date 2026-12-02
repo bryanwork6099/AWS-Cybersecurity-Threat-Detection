@@ -1,4 +1,3 @@
-﻿@{Name=.gitignore; Length@
 # Dataset files: raw, processed, and capture-level data
 dataset/
 
@@ -37,6 +36,9 @@ env/
 *.log
 *.tmp
 *.bak
+*.pre-*
 .DS_Store
 Thumbs.db
-@=}
+
+# Replay payloads and ground-truth data
+dataset/replay/
