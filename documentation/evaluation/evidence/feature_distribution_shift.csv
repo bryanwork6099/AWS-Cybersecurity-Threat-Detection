@@ -1,0 +1,157 @@
+ValidationCapture,Feature,TrainMean,ValidationMean,TrainMedian,ValidationMedian,KSStatistic,KSPValue,PSI,PSISeverity
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Destination Port,8918.3409,8659.00459,80.0,443.0,0.12869000000000008,0.0,0.14498905764597472,Moderate
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Flow Duration,19843463.15436,10553773.61376,60688.5,24156.5,0.14978,0.0,0.1721451834204963,Moderate
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Total Fwd Packets,16.08609,7.41084,2.0,2.0,0.12928000000000006,0.0,0.14004201743395708,Moderate
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Total Backward Packets,19.14033,7.81246,2.0,2.0,0.12490000000000001,0.0,0.1575276129231219,Moderate
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Total Length of Fwd Packets,602.44519,755.75925,76.0,60.0,0.13406,0.0,0.17416320458974097,Moderate
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Total Length of Bwd Packets,34330.93471,8154.05332,182.0,110.0,0.12868000000000002,0.0,0.17452868232773588,Moderate
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Fwd Packet Length Max,225.41917,164.48885,45.0,36.0,0.14027999999999996,0.0,0.1936390818925211,Moderate
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Fwd Packet Length Min,17.93989,18.41509,0.0,6.0,0.19094999999999995,0.0,0.01386782490469925,Low
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Fwd Packet Length Mean,58.24145567494819,47.52819451570799,41.0,33.0,0.13559,0.0,0.09951745951472968,Low
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Fwd Packet Length Std,73.70249557718326,48.124133953611945,0.0,0.0,0.14092000000000005,0.0,0.13633658631970372,Moderate
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Bwd Packet Length Max,1036.41334,381.13574,110.0,71.0,0.12937999999999994,0.0,0.2982891201739671,High
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Bwd Packet Length Min,44.83119,45.05727,0.0,6.0,0.16076000000000001,0.0,0.16009739167447476,Moderate
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Bwd Packet Length Mean,361.10408053148166,154.4040857711152,99.0,65.0,0.11961999999999995,0.0,0.30810779070458816,High
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Bwd Packet Length Std,389.1259773584214,119.3939472048431,0.0,0.0,0.12951000000000001,0.0,0.6042332786973057,High
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Flow Bytes/s,1458308.5502118408,1579007.2207034484,2306.1558045,7405.791673,0.17186,0.0,0.20732919679361317,Moderate
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Flow Packets/s,47278.11337981239,68664.65507151453,65.3626811923,161.85863535,0.15374,0.0,0.28760289038548886,High
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Flow IAT Mean,1784719.2761352642,696276.3215765109,23374.5,8003.833333500001,0.15736,0.0,0.2930405208106884,High
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Flow IAT Std,4161487.540110145,1267987.3403341358,13946.102210000001,79.38723659,0.14844000000000002,0.0,0.3152318314856801,High
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Flow IAT Max,13316324.59728,3585496.71484,48864.5,23890.0,0.15214999999999998,0.0,0.419060475019594,High
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Flow IAT Min,229240.29166,71742.5195,4.0,4.0,0.03414000000000006,4.565689275380652e-51,0.011107743923317053,Low
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Fwd IAT Total,19533638.92851,10261675.26455,150.0,46.0,0.15032,0.0,0.15772525632793022,Moderate
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Fwd IAT Mean,3660842.2095478233,1474092.947921645,108.0,29.7,0.15023000000000003,0.0,0.2529989628679442,High
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Fwd IAT Std,4864666.2342293,1008164.0095625025,0.0,0.0,0.12996000000000008,0.0,0.4027657205221407,High
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Fwd IAT Max,13186648.71665,3456870.56695,140.0,45.0,0.15045000000000003,0.0,0.37612728238912096,High
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Fwd IAT Min,1351162.0592,820910.48819,3.0,3.0,0.053509999999999946,7.151859906055404e-125,0.06950371220712923,Low
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Bwd IAT Total,12642707.69589,9682882.39012,4.0,3.0,0.13251000000000002,0.0,0.08636257511000174,Low
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Bwd IAT Mean,2417751.2679578993,1470148.1472197564,4.0,3.0,0.13235000000000008,0.0,0.09354642117787848,Low
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Bwd IAT Std,2177360.941938018,783605.0045911609,0.0,0.0,0.125,0.0,0.061167793393395044,Low
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Bwd IAT Max,6563432.94763,3039527.6684,4.0,3.0,0.13239,0.0,0.08304376299455167,Low
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Bwd IAT Min,1236179.04749,899495.14881,3.0,3.0,0.05467999999999995,2.2363358531846616e-130,0.056128589390390234,Low
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Fwd PSH Flags,0.05483,0.04068,0.0,0.0,0.014149999999999996,3.990542277580857e-09,,
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Bwd PSH Flags,0.0,0.0,0.0,0.0,0.0,1.0,,
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Fwd URG Flags,0.0,0.00031,0.0,0.0,0.00030999999999992145,1.0,,
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Bwd URG Flags,0.0,0.0,0.0,0.0,0.0,1.0,,
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Fwd Header Length,376.33217,194.45864,64.0,48.0,0.13153000000000004,0.0,0.16342092473322167,Moderate
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Bwd Header Length,430.75952,200.81592,44.0,40.0,0.1258100000000001,0.0,0.21364898264503465,Moderate
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Fwd Packets/s,42414.834209229135,58864.83892974041,32.834522221200004,83.88206182,0.15252,0.0,0.28355625038494225,High
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Bwd Packets/s,4943.279170601282,9799.816142004578,16.34133786645,32.756545169999995,0.13163999999999998,0.0,0.1458781502913876,Moderate
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Min Packet Length,17.25122,17.80211,0.0,6.0,0.20024000000000008,0.0,0.016139583156211886,Low
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Max Packet Length,1092.65404,424.95294,114.0,76.0,0.13441999999999998,0.0,0.33829007508626086,High
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Packet Length Mean,194.48197567993716,98.70869448637106,67.6,52.4,0.13196000000000002,0.0,0.20380181270237488,Moderate
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Packet Length Std,329.69440829202813,126.2854588256878,36.37306696,19.03005142,0.14237000000000005,0.0,0.5966001662183676,High
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Packet Length Variance,463686.3627701606,75633.08428720458,1323.0,362.1428571,0.13748,0.0,0.5965728442294642,High
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,FIN Flag Count,0.05058,0.01046,0.0,0.0,0.040120000000000045,2.291015419824149e-70,,
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,SYN Flag Count,0.05483,0.04068,0.0,0.0,0.014149999999999996,3.990542277580857e-09,,
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,RST Flag Count,0.00027,0.0003,0.0,0.0,3.0000000000085514e-05,1.0,,
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,PSH Flag Count,0.24923,0.37272,0.0,0.0,0.12348999999999999,0.0,,
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,ACK Flag Count,0.32679,0.24198,0.0,0.0,0.08480999999999994,2.5120572583e-313,,
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,URG Flag Count,0.10048,0.09506,0.0,0.0,0.00541999999999998,0.1055828348180815,,
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,CWE Flag Count,0.0,0.00031,0.0,0.0,0.00030999999999992145,1.0,,
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,ECE Flag Count,0.00027,0.0003,0.0,0.0,3.0000000000085514e-05,1.0,,
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Down/Up Ratio,0.64153,0.71452,1.0,1.0,0.06680000000000003,1.982801091092177e-194,0.01967311252329993,Low
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Average Packet Size,215.2986501875999,111.41774695055291,86.75,66.3875,0.13101000000000002,0.0,0.21859410650981503,Moderate
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Avg Fwd Segment Size,58.24145567494819,47.52819451570799,41.0,33.0,0.13559,0.0,0.09951745951472968,Low
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Avg Bwd Segment Size,361.10408053149166,154.4040857711152,99.0,65.0,0.11961999999999995,0.0,0.30810779070458816,High
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Fwd Header Length.1,376.33217,194.45864,64.0,48.0,0.13153000000000004,0.0,0.16342092473322167,Moderate
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Fwd Avg Bytes/Bulk,0.0,0.0,0.0,0.0,0.0,1.0,,
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Fwd Avg Packets/Bulk,0.0,0.0,0.0,0.0,0.0,1.0,,
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Fwd Avg Bulk Rate,0.0,0.0,0.0,0.0,0.0,1.0,,
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Bwd Avg Bytes/Bulk,0.0,0.0,0.0,0.0,0.0,1.0,,
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Bwd Avg Packets/Bulk,0.0,0.0,0.0,0.0,0.0,1.0,,
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Bwd Avg Bulk Rate,0.0,0.0,0.0,0.0,0.0,1.0,,
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Subflow Fwd Packets,16.08609,7.41084,2.0,2.0,0.12928000000000006,0.0,0.14004201743395708,Moderate
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Subflow Fwd Bytes,602.44519,755.46263,76.0,60.0,0.13406,0.0,0.17416320458974097,Moderate
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Subflow Bwd Packets,19.14033,7.81246,2.0,2.0,0.12490000000000001,0.0,0.1575276129231219,Moderate
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Subflow Bwd Bytes,34330.73312,8153.71055,182.0,110.0,0.12868000000000002,0.0,0.17452868232773588,Moderate
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Init_Win_bytes_forward,7720.43456,5890.91621,229.0,286.0,0.11967000000000005,0.0,0.1528389450658089,Moderate
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Init_Win_bytes_backward,2565.11955,1903.51801,0.0,-1.0,0.13715999999999995,0.0,0.23684677265285198,Moderate
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,act_data_pkt_fwd,9.22052,4.13041,1.0,1.0,0.06222000000000005,1.0212810081289048e-168,0.05295885428511804,Low
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,min_seg_size_forward,26.24088,25.86198,32.0,24.0,0.08384999999999998,2.847407172626381e-306,0.028389243300300116,Low
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Active Mean,86107.48532908782,73815.0871847936,0.0,0.0,0.09249000000000007,0.0,0.05669064939939701,Low
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Active Std,51448.99065159107,50195.92485140409,0.0,0.0,0.01032999999999995,4.609365136602909e-05,,
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Active Max,173948.74515,160919.70621,0.0,0.0,0.09249000000000007,0.0,0.06860396215384632,Low
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Active Min,56335.86935,45922.25285,0.0,0.0,0.09249000000000007,0.0,0.07233600385439383,Low
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Idle Mean,12471202.183644082,3080162.11065664,0.0,0.0,0.11785000000000001,0.0,0.3035521388657811,High
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Idle Std,328549.12997815973,145058.20923033348,0.0,0.0,0.006480000000000041,0.02988983797236111,,
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Idle Max,12744878.2073,3188778.67809,0.0,0.0,0.12591999999999992,0.0,0.30730213591317806,High
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Idle Min,12191762.7115,2931008.76055,0.0,0.0,0.11108000000000007,0.0,0.30264996560417073,High
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Destination Port,8918.3409,8545.47779,80.0,80.0,0.07853000000000004,1.211939555426133e-268,0.10135484747852257,Moderate
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Flow Duration,19843463.15436,13550809.24041,60688.5,47494.0,0.08062999999999998,3.358745406482723e-283,0.046918422601863685,Low
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Total Fwd Packets,16.08609,14.0735,2.0,2.0,0.08978000000000008,0.0,0.10578888516017264,Moderate
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Total Backward Packets,19.14033,16.73919,2.0,2.0,0.09999000000000002,0.0,0.10742946793352262,Moderate
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Total Length of Fwd Packets,602.44519,587.36669,76.0,68.0,0.09906999999999999,0.0,0.10836827511253568,Moderate
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Total Length of Bwd Packets,34330.93471,27117.78116,182.0,149.0,0.10309999999999997,0.0,0.15216627782653253,Moderate
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Fwd Packet Length Max,225.41917,179.84807,45.0,42.0,0.10546,0.0,0.1261697802739023,Moderate
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Fwd Packet Length Min,17.93989,22.47116,0.0,6.0,0.14394999999999997,0.0,0.08787992736870065,Low
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Fwd Packet Length Mean,58.24145567494819,50.24361059416331,41.0,38.0,0.05954999999999999,1.4231163937961677e-154,0.03247157509169071,Low
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Fwd Packet Length Std,73.70249557718326,51.260647439874056,0.0,0.0,0.11077999999999999,0.0,0.0814562901055026,Low
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Bwd Packet Length Max,1036.41334,432.61557,110.0,96.0,0.10599999999999998,0.0,0.2692116692496753,High
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Bwd Packet Length Min,44.83119,54.71337,0.0,6.0,0.13684000000000002,0.0,0.07367694429308808,Low
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Bwd Packet Length Mean,361.10408053148166,170.5077612971342,99.0,88.0,0.10821000000000003,0.0,0.3061902318832358,High
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Bwd Packet Length Std,389.1259773584214,133.01990844645596,0.0,0.0,0.10894999999999999,0.0,0.5748531752380042,High
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Flow Bytes/s,1458308.5502118408,1635972.8886083062,2306.1558045,3935.822439,0.09681000000000001,0.0,0.06292218907700368,Low
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Flow Packets/s,47278.11337981239,48282.03879169403,65.3626811923,82.26051906,0.10072000000000002,0.0,0.12008933171006561,Moderate
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Flow IAT Mean,1784719.2761352642,999895.9307151593,23374.5,18572.22024,0.10150999999999999,0.0,0.11634365650426437,Moderate
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Flow IAT Std,4161487.540110145,1741256.52989543,13946.102210000001,220.19384415000002,0.09633000000000003,0.0,0.16605481833342114,Moderate
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Flow IAT Max,13316324.59728,4695610.76756,48864.5,34340.5,0.11563999999999997,0.0,0.27736577138324214,High
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Flow IAT Min,229240.29166,120892.03825,4.0,4.0,0.05628,4.2485452163379323e-138,0.01866825405328238,Low
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Fwd IAT Total,19533638.92851,13248237.03724,150.0,5.0,0.08479000000000003,3.530375768e-313,0.05607482632272957,Low
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Fwd IAT Mean,3660842.2095478233,2153230.467868231,108.0,4.0,0.09958,0.0,0.1330570513766428,Moderate
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Fwd IAT Std,4864666.2342293,1275466.9026349187,0.0,0.0,0.09723000000000004,0.0,0.34278110062515627,High
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Fwd IAT Max,13186648.71665,4565997.58517,140.0,4.0,0.10249999999999992,0.0,0.2887391312802552,High
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Fwd IAT Min,1351162.0592,1308689.56869,3.0,3.0,0.04116,4.851774318820297e-74,0.022361981465570436,Low
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Bwd IAT Total,12642707.69589,12291578.96784,4.0,3.0,0.10121000000000002,0.0,0.049433650448364105,Low
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Bwd IAT Mean,2417751.2679578993,2048975.226159071,4.0,3.0,0.10126000000000002,0.0,0.06097553048970168,Low
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Bwd IAT Std,2177360.941938018,938312.2658612127,0.0,0.0,0.10024,0.0,0.039822355925348094,Low
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Bwd IAT Max,6563432.94763,3866707.03797,4.0,3.0,0.10113000000000005,0.0,0.054653409968010234,Low
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Bwd IAT Min,1236179.04749,1344051.38383,3.0,1.0,0.06153000000000003,5.29652187301433e-165,0.0398913626087434,Low
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Fwd PSH Flags,0.05483,0.04532,0.0,0.0,0.009510000000000018,0.00023466664920763938,,
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Bwd PSH Flags,0.0,0.0,0.0,0.0,0.0,1.0,,
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Fwd URG Flags,0.0,0.0,0.0,0.0,0.0,1.0,,
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Bwd URG Flags,0.0,0.0,0.0,0.0,0.0,1.0,,
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Fwd Header Length,376.33217,329.17042,64.0,64.0,0.0960399999999999,0.0,0.08719758733521563,Low
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Bwd Header Length,430.75952,378.83956,44.0,40.0,0.0993400000000001,0.0,0.1335461941317367,Moderate
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Fwd Packets/s,42414.834209229135,42516.51931168657,32.834522221200004,41.900319145,0.09879,0.0,0.12760009577803108,Moderate
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Bwd Packets/s,4943.279170601282,5925.519480019068,16.34133786645,21.515787215,0.10732,0.0,0.04266239810137343,Low
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Min Packet Length,17.25122,21.76755,0.0,6.0,0.15289000000000008,0.0,0.10033938940448049,Moderate
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Max Packet Length,1092.65404,470.31258,114.0,99.0,0.10821000000000003,0.0,0.2748480240872433,High
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Packet Length Mean,194.48197567993716,105.69681229147166,67.6,61.0,0.10969999999999991,0.0,0.2051923879309186,Moderate
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Packet Length Std,329.69440829202813,137.62405790053324,36.37306696,30.67246322,0.10992000000000002,0.0,0.5433905654629545,High
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Packet Length Variance,463686.3627701606,78748.23072809164,1323.0,940.8,0.10992000000000002,0.0,0.5433257991727026,High
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,FIN Flag Count,0.05058,0.00547,0.0,0.0,0.045110000000000094,7.468570843832413e-89,,
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,SYN Flag Count,0.05483,0.04532,0.0,0.0,0.009510000000000018,0.00023466664920763938,,
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,RST Flag Count,0.00027,0.00036,0.0,0.0,9.00000000000345e-05,1.0,,
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,PSH Flag Count,0.24923,0.25793,0.0,0.0,0.008700000000000041,0.0010263498344456822,,
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,ACK Flag Count,0.32679,0.26705,0.0,0.0,0.059740000000000015,1.4699278920515473e-155,,
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,URG Flag Count,0.10048,0.11598,0.0,0.0,0.01550000000000007,7.279579151040383e-11,,
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,CWE Flag Count,0.0,0.0,0.0,0.0,0.0,1.0,,
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,ECE Flag Count,0.00027,0.00036,0.0,0.0,9.00000000000345e-05,1.0,,
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Down/Up Ratio,0.64153,0.67607,1.0,1.0,0.04255000000000003,4.248766907326564e-79,0.007849808022343929,Low
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Average Packet Size,215.2986501875999,120.43661436422248,86.75,77.5,0.11006000000000005,0.0,0.21237527277569607,Moderate
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Avg Fwd Segment Size,58.24145567494819,50.24361059416331,41.0,38.0,0.05954999999999999,1.4231163937961677e-154,0.03247157509169071,Low
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Avg Bwd Segment Size,361.10408053149166,170.50776129714419,99.0,88.0,0.10821000000000003,0.0,0.3061902318832358,High
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Fwd Header Length.1,376.33217,329.17042,64.0,64.0,0.0960399999999999,0.0,0.08719758733521563,Low
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Fwd Avg Bytes/Bulk,0.0,0.0,0.0,0.0,0.0,1.0,,
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Fwd Avg Packets/Bulk,0.0,0.0,0.0,0.0,0.0,1.0,,
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Fwd Avg Bulk Rate,0.0,0.0,0.0,0.0,0.0,1.0,,
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Bwd Avg Bytes/Bulk,0.0,0.0,0.0,0.0,0.0,1.0,,
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Bwd Avg Packets/Bulk,0.0,0.0,0.0,0.0,0.0,1.0,,
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Bwd Avg Bulk Rate,0.0,0.0,0.0,0.0,0.0,1.0,,
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Subflow Fwd Packets,16.08609,14.0735,2.0,2.0,0.08978000000000008,0.0,0.10578888516017264,Moderate
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Subflow Fwd Bytes,602.44519,587.36669,76.0,68.0,0.09906999999999999,0.0,0.10836827511253568,Moderate
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Subflow Bwd Packets,19.14033,16.73919,2.0,2.0,0.09999000000000002,0.0,0.10742946793352262,Moderate
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Subflow Bwd Bytes,34330.73312,27121.22837,182.0,149.0,0.10309999999999997,0.0,0.15216627782653253,Moderate
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Init_Win_bytes_forward,7720.43456,6584.84408,229.0,110.0,0.09606000000000003,0.0,0.07711039659524987,Low
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Init_Win_bytes_backward,2565.11955,2608.52807,0.0,-1.0,0.08448000000000006,6.824988218414e-311,0.1503740040897297,Moderate
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,act_data_pkt_fwd,9.22052,10.69237,1.0,1.0,0.04088999999999998,4.454608575049145e-73,0.017166183006680304,Low
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,min_seg_size_forward,26.24088,25.66224,32.0,20.0,0.04608000000000001,1.0663408682902955e-92,0.008558109468603158,Low
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Active Mean,86107.48532908782,78910.0952517811,0.0,0.0,0.06490000000000007,1.5351642424476093e-183,0.03626711682518192,Low
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Active Std,51448.99065159107,50023.82819766284,0.0,0.0,0.02793000000000001,2.561886697585762e-34,,
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Active Max,173948.74515,175815.78839,0.0,0.0,0.06490000000000007,1.5351642424476093e-183,0.04296550122719873,Low
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Active Min,56335.86935,53321.23727,0.0,0.0,0.06490000000000007,1.5351642424476093e-183,0.038663869370701334,Low
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Idle Mean,12471202.183644082,4008398.1525038695,0.0,0.0,0.10502,0.0,0.2824668486753545,High
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Idle Std,328549.12997815973,144607.60911794583,0.0,0.0,0.0240800000000001,1.2838483444487736e-25,,
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Idle Max,12744878.2073,4111533.74506,0.0,0.0,0.11338999999999999,0.0,0.2842064902346257,High
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Idle Min,12191762.7115,3847004.40257,0.0,0.0,0.09788000000000008,0.0,0.2833743296700804,High
