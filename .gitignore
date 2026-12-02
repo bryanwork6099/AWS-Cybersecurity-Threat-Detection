@@ -1,0 +1,42 @@
+﻿@{Name=.gitignore; Length@
+# Dataset files: raw, processed, and capture-level data
+dataset/
+
+# Trained models and generated predictions
+*.model
+*.ubj
+*.pkl
+*.joblib
+*.npz
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+.aws/
+*credentials*
+*secret*
+*private-key*
+*.pem
+*.key
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+@=}

@@ -1,0 +1,107 @@
+{
+    "baseline_78_features": {
+        "features": 78,
+        "removed_features": [],
+        "best_iteration": 5,
+        "best_validation_pr_auc": 0.05168094208667098,
+        "training_seconds": 11.15,
+        "roc_auc": 0.8879644822563569,
+        "average_precision": 0.08658817404548383,
+        "precision": 0.09986347777721596,
+        "recall": 0.9063790729692519,
+        "f1": 0.17990526507560575,
+        "threshold": 0.10427508503198624,
+        "per_capture": {
+            "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv": {
+                "records": 245251,
+                "suspicious": 36,
+                "roc_auc": 0.2318444471631471,
+                "average_precision": 0.00017937232975942557,
+                "precision": 0.0003476749239461104,
+                "recall": 0.1111111111111111,
+                "f1": 0.0006931808335499523
+            },
+            "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv": {
+                "records": 156571,
+                "suspicious": 2143,
+                "roc_auc": 0.9035415127184508,
+                "average_precision": 0.21003020574514486,
+                "precision": 0.23827369439071566,
+                "recall": 0.9197386840877275,
+                "f1": 0.3784925588094095
+            }
+        }
+    },
+    "remove_bwd_packet_length_std": {
+        "features": 77,
+        "removed_features": [
+            "Bwd Packet Length Std"
+        ],
+        "best_iteration": 18,
+        "best_validation_pr_auc": 0.1491459280943715,
+        "training_seconds": 15.53,
+        "roc_auc": 0.9655451565786347,
+        "average_precision": 0.24653916311106921,
+        "precision": 0.006272697259821723,
+        "recall": 0.008719596145020651,
+        "f1": 0.007296466973886329,
+        "threshold": 0.10427508503198624,
+        "per_capture": {
+            "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv": {
+                "records": 245251,
+                "suspicious": 36,
+                "roc_auc": 0.9082078198950128,
+                "average_precision": 0.0015251816504056681,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0.0
+            },
+            "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv": {
+                "records": 156571,
+                "suspicious": 2143,
+                "roc_auc": 0.9713226405778144,
+                "average_precision": 0.5334317356117649,
+                "precision": 0.027181688125894134,
+                "recall": 0.008866075594960336,
+                "f1": 0.013370865587614356
+            }
+        }
+    },
+    "remove_top_3_gain_features": {
+        "features": 75,
+        "removed_features": [
+            "Bwd Packet Length Std",
+            "Packet Length Std",
+            "Destination Port"
+        ],
+        "best_iteration": 5,
+        "best_validation_pr_auc": 0.1760816882141724,
+        "training_seconds": 14.57,
+        "roc_auc": 0.9429072296496859,
+        "average_precision": 0.27132924572800804,
+        "precision": 0.11202596309874391,
+        "recall": 0.8554382744378155,
+        "f1": 0.19810819428207035,
+        "threshold": 0.10427508503198624,
+        "per_capture": {
+            "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv": {
+                "records": 245251,
+                "suspicious": 36,
+                "roc_auc": 0.885432341686547,
+                "average_precision": 0.004451583387761871,
+                "precision": 0.002208047105004907,
+                "recall": 0.5,
+                "f1": 0.004396678065461651
+            },
+            "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv": {
+                "records": 156571,
+                "suspicious": 2143,
+                "roc_auc": 0.9463378883935432,
+                "average_precision": 0.5103113602579794,
+                "precision": 0.21750913161305527,
+                "recall": 0.861409239384041,
+                "f1": 0.3473189087488241
+            }
+        }
+    }
+}

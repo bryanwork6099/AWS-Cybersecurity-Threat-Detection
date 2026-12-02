@@ -1,0 +1,182 @@
+{
+    "baseline_78_features": {
+        "features": 78,
+        "removed_features": [],
+        "best_iteration": 5,
+        "training_seconds": 24.259610652923584,
+        "roc_auc": 0.8879644822563569,
+        "average_precision": 0.08658817404548383,
+        "best_f1": {
+            "threshold": 0.10427508503198624,
+            "precision": 0.09986347777721596,
+            "recall": 0.9063790729692519,
+            "f1": 0.17990526507560578,
+            "f2": 0.34657635208647736,
+            "tp": 1975,
+            "fp": 17802,
+            "fn": 204,
+            "tn": 381841
+        },
+        "best_f2": {
+            "threshold": 0.10427508503198624,
+            "precision": 0.09986347777721596,
+            "recall": 0.9063790729692519,
+            "f1": 0.17990526507560578,
+            "f2": 0.34657635208647736,
+            "tp": 1975,
+            "fp": 17802,
+            "fn": 204,
+            "tn": 381841
+        },
+        "per_capture": {
+            "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv": {
+                "threshold": 0.10427508503198624,
+                "precision": 0.0003476749239461104,
+                "recall": 0.1111111111111111,
+                "f1": 0.0006931808335499523,
+                "f2": 0.0017168855695767879,
+                "tp": 4,
+                "fp": 11501,
+                "fn": 32,
+                "tn": 233714,
+                "roc_auc": 0.2318444471631471,
+                "average_precision": 0.00017937232975942557
+            },
+            "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv": {
+                "threshold": 0.10427508503198624,
+                "precision": 0.23827369439071566,
+                "recall": 0.9197386840877275,
+                "f1": 0.3784925588094095,
+                "f2": 0.5850748040845405,
+                "tp": 1971,
+                "fp": 6301,
+                "fn": 172,
+                "tn": 148127,
+                "roc_auc": 0.9035415127184508,
+                "average_precision": 0.21003020574514486
+            }
+        }
+    },
+    "remove_bwd_packet_length_std": {
+        "features": 77,
+        "removed_features": [
+            "Bwd Packet Length Std"
+        ],
+        "best_iteration": 18,
+        "training_seconds": 29.9564106464386,
+        "roc_auc": 0.9655451565786347,
+        "average_precision": 0.24653916311106921,
+        "best_f1": {
+            "threshold": 0.06904620677232742,
+            "precision": 0.2896690380451593,
+            "recall": 0.8595686094538779,
+            "f1": 0.43331405436668596,
+            "f2": 0.6168489000131735,
+            "tp": 1873,
+            "fp": 4593,
+            "fn": 306,
+            "tn": 395050
+        },
+        "best_f2": {
+            "threshold": 0.06904620677232742,
+            "precision": 0.2896690380451593,
+            "recall": 0.8595686094538779,
+            "f1": 0.43331405436668596,
+            "f2": 0.6168489000131735,
+            "tp": 1873,
+            "fp": 4593,
+            "fn": 306,
+            "tn": 395050
+        },
+        "per_capture": {
+            "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv": {
+                "threshold": 0.06904620677232742,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0.0,
+                "f2": 0.0,
+                "tp": 0,
+                "fp": 3428,
+                "fn": 36,
+                "tn": 241787,
+                "roc_auc": 0.9082078198950128,
+                "average_precision": 0.0015251816504056681
+            },
+            "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv": {
+                "threshold": 0.06904620677232742,
+                "precision": 0.6165240289664253,
+                "recall": 0.8740083994400373,
+                "f1": 0.7230264427716656,
+                "f2": 0.8066322136089578,
+                "tp": 1873,
+                "fp": 1165,
+                "fn": 270,
+                "tn": 153263,
+                "roc_auc": 0.9713226405778144,
+                "average_precision": 0.5334317356117649
+            }
+        }
+    },
+    "remove_top_3_gain_features": {
+        "features": 75,
+        "removed_features": [
+            "Bwd Packet Length Std",
+            "Packet Length Std",
+            "Destination Port"
+        ],
+        "best_iteration": 5,
+        "training_seconds": 24.683247804641724,
+        "roc_auc": 0.9429072296496859,
+        "average_precision": 0.27132924572800804,
+        "best_f1": {
+            "threshold": 0.112821564078331,
+            "precision": 0.3231262239629696,
+            "recall": 0.8329508949059201,
+            "f1": 0.46562339661364804,
+            "f2": 0.6331542594013814,
+            "tp": 1815,
+            "fp": 3802,
+            "fn": 364,
+            "tn": 395841
+        },
+        "best_f2": {
+            "threshold": 0.112821564078331,
+            "precision": 0.3231262239629696,
+            "recall": 0.8329508949059201,
+            "f1": 0.46562339661364804,
+            "f2": 0.6331542594013814,
+            "tp": 1815,
+            "fp": 3802,
+            "fn": 364,
+            "tn": 395841
+        },
+        "per_capture": {
+            "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv": {
+                "threshold": 0.112821564078331,
+                "precision": 0.006915097963887821,
+                "recall": 0.5,
+                "f1": 0.013641530882910194,
+                "f2": 0.03276301419730615,
+                "tp": 18,
+                "fp": 2585,
+                "fn": 18,
+                "tn": 242630,
+                "roc_auc": 0.885432341686547,
+                "average_precision": 0.004451583387761871
+            },
+            "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv": {
+                "threshold": 0.112821564078331,
+                "precision": 0.5962176509621765,
+                "recall": 0.838544097060196,
+                "f1": 0.6969168121000582,
+                "f2": 0.7755049197307095,
+                "tp": 1797,
+                "fp": 1217,
+                "fn": 346,
+                "tn": 153211,
+                "roc_auc": 0.9463378883935432,
+                "average_precision": 0.5103113602579794
+            }
+        }
+    }
+}

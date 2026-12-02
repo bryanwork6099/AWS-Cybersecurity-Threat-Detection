@@ -1,0 +1,70 @@
+{
+    "model": "remove_top_3_gain_features",
+    "features": 75,
+    "removed_features": [
+        "Bwd Packet Length Std",
+        "Packet Length Std",
+        "Destination Port"
+    ],
+    "validation_selected_threshold": 0.11282156,
+    "best_iteration": 5,
+    "training_seconds": 14.626338005065918,
+    "test_records": 614848,
+    "test_benign": 394758,
+    "test_suspicious": 220090,
+    "test_prevalence": 0.3579583897158322,
+    "roc_auc": 0.8228844088218006,
+    "average_precision": 0.7973135654049193,
+    "overall": {
+        "threshold": 0.11282156,
+        "precision": 0.9241471571906354,
+        "recall": 0.37664591757917215,
+        "f1": 0.5351754414280642,
+        "f2": 0.42727253984289626,
+        "tp": 82896,
+        "fp": 6804,
+        "fn": 137194,
+        "tn": 387954
+    },
+    "per_capture": {
+        "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv": {
+            "threshold": 0.11282156,
+            "precision": 0.9537070231638353,
+            "recall": 0.6442208542949098,
+            "f1": 0.7689933467920534,
+            "f2": 0.6889338517240053,
+            "tp": 82468,
+            "fp": 4003,
+            "fn": 45544,
+            "tn": 91061,
+            "roc_auc": 0.9791415474587506,
+            "average_precision": 0.9846796928240893
+        },
+        "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv": {
+            "threshold": 0.11282156,
+            "precision": 0.2708860759493671,
+            "recall": 0.004748696327526906,
+            "f1": 0.009333769490786174,
+            "f2": 0.005909969621651479,
+            "tp": 428,
+            "fp": 1152,
+            "fn": 89702,
+            "tn": 120402,
+            "roc_auc": 0.624509163664397,
+            "average_precision": 0.635228952438488
+        },
+        "Friday-WorkingHours-Morning.pcap_ISCX.csv": {
+            "threshold": 0.11282156,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "f2": 0.0,
+            "tp": 0,
+            "fp": 1649,
+            "fn": 1948,
+            "tn": 176491,
+            "roc_auc": 0.8572469029734358,
+            "average_precision": 0.048767909429112945
+        }
+    }
+}
